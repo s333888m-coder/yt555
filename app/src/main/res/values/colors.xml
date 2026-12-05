@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="yt_bg_pure">#0F0F0F</color>
+    <color name="yt_surface">#181818</color>
+    <color name="yt_surface_elevated">#222222</color>
+    <color name="yt_card">#272727</color>
+    <color name="yt_red">#FF0033</color>
+    <color name="yt_red_soft">#2BFF0033</color>
+    <color name="yt_blue">#3EA6FF</color>
+    <color name="yt_green">#2BA640</color>
+    <color name="yt_amber">#FFB300</color>
+    <color name="yt_text_primary">#F1F1F1</color>
+    <color name="yt_text_secondary">#AAAAAA</color>
+    <color name="yt_divider">#2C2C2C</color>
+</resources>

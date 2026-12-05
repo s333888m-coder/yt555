@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/yt_surface"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Premium Ad-Blocker &amp; Playback"
+            android:textColor="@color/yt_text_primary"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:layout_marginBottom="10dp"
+            android:text="Alag-alag AdBlock methods ON/OFF karke best setup chunein:"
+            android:textColor="@color/yt_text_secondary"
+            android:textSize="12sp" />
+
+        <com.google.android.material.switchmaterial.SwitchMaterial
+            android:id="@+id/swMethod1Network"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Method 1: Network &amp; Ad-Server Host Blocker"
+            android:textColor="@color/yt_text_primary" />
+
+        <com.google.android.material.switchmaterial.SwitchMaterial
+            android:id="@+id/swMethod2Css"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Method 2: CSS Cosmetic Hider (Banners/Shorts)"
+            android:textColor="@color/yt_text_primary" />
+
+        <com.google.android.material.switchmaterial.SwitchMaterial
+            android:id="@+id/swMethod3AutoSkip"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Method 3: JS Video Ad Auto-Skip &amp; 16x Fast-Forward"
+            android:textColor="@color/yt_text_primary" />
+
+        <com.google.android.material.switchmaterial.SwitchMaterial
+            android:id="@+id/swMethod4JsonPatch"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Method 4: Player JSON / Fetch Ad-Slot Stripper"
+            android:textColor="@color/yt_text_primary" />
+
+        <com.google.android.material.switchmaterial.SwitchMaterial
+            android:id="@+id/swMethod5PopupKiller"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Method 5: Anti-Adblock Popup &amp; Overlay Killer"
+            android:textColor="@color/yt_text_primary" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginVertical="10dp"
+            android:background="@color/yt_divider" />
+
+        <com.google.android.material.switchmaterial.SwitchMaterial
+            android:id="@+id/swBackgroundPlay"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Background Audio Play (Screen Off Music)"
+            android:textColor="@color/yt_green" />
+
+        <com.google.android.material.switchmaterial.SwitchMaterial
+            android:id="@+id/swAutoPip"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Auto Picture-in-Picture (PiP) on Home Press"
+            android:textColor="@color/yt_blue" />
+
+        <com.google.android.material.switchmaterial.SwitchMaterial
+            android:id="@+id/swHumanizedComment"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Humanized Comment Engine + Auto Newest Sort"
+            android:textColor="@color/yt_amber" />
+
+        <com.google.android.material.switchmaterial.SwitchMaterial
+            android:id="@+id/swVerifyPublicTick"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Verify Public Visibility (Green Tick Badge)"
+            android:textColor="@color/yt_green" />
+
+    </LinearLayout>
+</ScrollView>
